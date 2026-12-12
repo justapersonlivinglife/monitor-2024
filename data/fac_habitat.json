@@ -41,12 +41,6 @@
     "status": "Dispo à venir",
     "price": "487"
   },
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-les-hauts-bois/": {
-    "title": "Fac-Habitat Les Hauts Bois",
-    "available": true,
-    "status": "Dispo à venir",
-    "price": "483"
-  },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-compas/": {
     "title": "Fac-Habitat Compas",
     "available": true,
@@ -88,6 +82,12 @@
     "available": false,
     "status": "Complet",
     "price": "404"
+  },
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-les-hauts-bois/": {
+    "title": "Fac-Habitat Les Hauts Bois",
+    "available": false,
+    "status": "Complet",
+    "price": "483"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-francois-huber/": {
     "title": "Fac-Habitat François Huber",
