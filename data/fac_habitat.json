@@ -1,4 +1,10 @@
 {
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-pablo-picasso-2/": {
+    "title": "Fac-Habitat Picasso",
+    "available": true,
+    "status": "Dispo immédiate",
+    "price": "473"
+  },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-fourmont/": {
     "title": "Fac-Habitat Fourmont",
     "available": true,
@@ -11,12 +17,6 @@
     "status": "Dispo à venir",
     "price": "467"
   },
-  "https://logement.smerra.fr/residence-etudiante/erwin-guldner/": {
-    "title": "Fac-Habitat Erwin Guldner",
-    "available": true,
-    "status": "Dispo à venir",
-    "price": "465"
-  },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-leo-ferre/": {
     "title": "Fac-Habitat Léo Ferre",
     "available": true,
@@ -28,12 +28,6 @@
     "available": true,
     "status": "Dispo à venir",
     "price": "464"
-  },
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-pablo-picasso-2/": {
-    "title": "Fac-Habitat Picasso",
-    "available": true,
-    "status": "Dispo à venir",
-    "price": "473"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-belle-isle/": {
     "title": "Fac-Habitat Belle Isle",
@@ -67,6 +61,12 @@
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-maximilien-perret/": {
     "title": "Fac-Habitat Maximilien Perret",
+    "available": false,
+    "status": "Complet",
+    "price": "465"
+  },
+  "https://logement.smerra.fr/residence-etudiante/erwin-guldner/": {
+    "title": "Fac-Habitat Erwin Guldner",
     "available": false,
     "status": "Complet",
     "price": "465"
