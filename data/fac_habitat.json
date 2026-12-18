@@ -23,6 +23,12 @@
     "status": "Dispo à venir",
     "price": "465"
   },
+  "https://logement.smerra.fr/residence-etudiante/erwin-guldner/": {
+    "title": "Fac-Habitat Erwin Guldner",
+    "available": true,
+    "status": "Dispo à venir",
+    "price": "465"
+  },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-gainsbourg/": {
     "title": "Fac-Habitat Gainsbourg",
     "available": true,
@@ -70,12 +76,6 @@
     "available": false,
     "status": "Complet",
     "price": "469"
-  },
-  "https://logement.smerra.fr/residence-etudiante/erwin-guldner/": {
-    "title": "Fac-Habitat Erwin Guldner",
-    "available": false,
-    "status": "Complet",
-    "price": "465"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-pablo-picasso/": {
     "title": "Fac-Habitat Pablo Picasso",
