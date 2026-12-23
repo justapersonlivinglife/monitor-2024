@@ -5,11 +5,11 @@
     "status": "Dispo immédiate",
     "price": "473"
   },
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-le-studio/": {
-    "title": "Fac-Habitat Le Studio",
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-fourmont/": {
+    "title": "Fac-Habitat Fourmont",
     "available": true,
-    "status": "Dispo à venir",
-    "price": "477"
+    "status": "Dispo immédiate",
+    "price": "480"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-hortense-wild/": {
     "title": "Fac-Habitat Hortense Wild",
@@ -41,12 +41,6 @@
     "status": "Dispo à venir",
     "price": "418"
   },
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-fourmont/": {
-    "title": "Fac-Habitat Fourmont",
-    "available": true,
-    "status": "Dispo à venir",
-    "price": "480"
-  },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-francois-huber/": {
     "title": "Fac-Habitat François Huber",
     "available": true,
@@ -58,6 +52,12 @@
     "available": false,
     "status": "Complet",
     "price": "441"
+  },
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-le-studio/": {
+    "title": "Fac-Habitat Le Studio",
+    "available": false,
+    "status": "Complet",
+    "price": "477"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-adelaide/": {
     "title": "Fac-Habitat Adélaïde",
