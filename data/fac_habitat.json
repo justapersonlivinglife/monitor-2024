@@ -1,33 +1,15 @@
 {
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-leo-ferre/": {
-    "title": "Fac-Habitat Léo Ferre",
-    "available": true,
-    "status": "Dispo à venir",
-    "price": "318"
-  },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-ecrivains/": {
     "title": "Fac-Habitat Ecrivains",
     "available": true,
     "status": "Dispo à venir",
     "price": "464"
   },
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-belle-isle/": {
-    "title": "Fac-Habitat Belle Isle",
-    "available": true,
-    "status": "Dispo à venir",
-    "price": "487"
-  },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-compas/": {
     "title": "Fac-Habitat Compas",
     "available": true,
     "status": "Dispo à venir",
     "price": "418"
-  },
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-francois-huber/": {
-    "title": "Fac-Habitat François Huber",
-    "available": true,
-    "status": "Dispo à venir",
-    "price": "458"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-mis-pour-jeunes-actifs/": {
     "title": "Fac-Habitat MIS pour jeunes actifs",
@@ -77,11 +59,23 @@
     "status": "Complet",
     "price": "404"
   },
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-leo-ferre/": {
+    "title": "Fac-Habitat Léo Ferre",
+    "available": false,
+    "status": "Complet",
+    "price": "318"
+  },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-pablo-picasso-2/": {
     "title": "Fac-Habitat Picasso",
     "available": false,
     "status": "Complet",
     "price": "473"
+  },
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-belle-isle/": {
+    "title": "Fac-Habitat Belle Isle",
+    "available": false,
+    "status": "Complet",
+    "price": "487"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-les-hauts-bois/": {
     "title": "Fac-Habitat Les Hauts Bois",
@@ -94,5 +88,11 @@
     "available": false,
     "status": "Complet",
     "price": "480"
+  },
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-francois-huber/": {
+    "title": "Fac-Habitat François Huber",
+    "available": false,
+    "status": "Complet",
+    "price": "458"
   }
 }
