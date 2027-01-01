@@ -1,15 +1,9 @@
 {
-  "https://logement.smerra.fr/residence-etudiante/erwin-guldner/": {
-    "title": "Fac-Habitat Erwin Guldner",
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-les-hauts-bois/": {
+    "title": "Fac-Habitat Les Hauts Bois",
     "available": true,
     "status": "Dispo à venir",
-    "price": "465"
-  },
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-compas/": {
-    "title": "Fac-Habitat Compas",
-    "available": true,
-    "status": "Dispo à venir",
-    "price": "418"
+    "price": "483"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-mis-pour-jeunes-actifs/": {
     "title": "Fac-Habitat MIS pour jeunes actifs",
@@ -37,6 +31,12 @@
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-maximilien-perret/": {
     "title": "Fac-Habitat Maximilien Perret",
+    "available": false,
+    "status": "Complet",
+    "price": "465"
+  },
+  "https://logement.smerra.fr/residence-etudiante/erwin-guldner/": {
+    "title": "Fac-Habitat Erwin Guldner",
     "available": false,
     "status": "Complet",
     "price": "465"
@@ -77,11 +77,11 @@
     "status": "Complet",
     "price": "487"
   },
-  "https://logement.smerra.fr/residence-etudiante/fac-habitat-les-hauts-bois/": {
-    "title": "Fac-Habitat Les Hauts Bois",
+  "https://logement.smerra.fr/residence-etudiante/fac-habitat-compas/": {
+    "title": "Fac-Habitat Compas",
     "available": false,
     "status": "Complet",
-    "price": "483"
+    "price": "418"
   },
   "https://logement.smerra.fr/residence-etudiante/fac-habitat-fourmont/": {
     "title": "Fac-Habitat Fourmont",
